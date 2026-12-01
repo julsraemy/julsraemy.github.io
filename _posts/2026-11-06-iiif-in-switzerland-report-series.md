@@ -1,6 +1,6 @@
 ---
 title: "IIIF in Switzerland: A Report Series"
-excerpt: "A living panorama of IIIF-compatible platforms and engaged institutions in Switzerland, now in version 1.1 with 27 platforms, from libraries and archives to research infrastructures and museums."
+excerpt: "A living panorama of IIIF-compatible platforms and engaged institutions in Switzerland, now in version 1.2 with 28 platforms, from libraries and archives to research infrastructures and museums."
 toc: false
 categories:
   - posts
@@ -19,13 +19,26 @@ In 2019, the Towards IIIF-Compliance Knowledge in Switzerland (TICKS) project at
  
 ## A living report
  
+<div class="notice--info" markdown="1">
+**Note:** like the report, this post is a living one. When a new version of the report is published, I update this post rather than writing a new one: its publication date stays the same, and the changes are added as new sections below.
+</div>
+
 The report is intended to be updated over time. Each new survey round will introduce a new major version, with minor versions adding platforms and corrections in between. This means that I don't know if I will update the report every year, but I expect that each survey round will introduce a new major version. The all-versions DOI always points to the latest one: [10.5281/zenodo.23242983](https://doi.org/10.5281/zenodo.23242983).
  
 | Version | Date | Platforms | DOI |
 |---|---|---|---|
+| 1.2 | 1 December 2026 | 28 | [10.5281/zenodo.24721205](https://doi.org/10.5281/zenodo.24721205) |
 | 1.1 | 5 November 2026 | 27 | [10.5281/zenodo.23318838](https://doi.org/10.5281/zenodo.23318838) |
 | 1.0 | 10 October 2026 | 23 | [10.5281/zenodo.23242984](https://doi.org/10.5281/zenodo.23242984) |
+
+## What's new in version 1.2
  
+- Added: Bibliothèque de Genève, Manuscrits et archives privées.
+- Books as Data now qualifies with the Presentation API 3.0 (more than 180,000 Manifests, working Content Search 1.0).
+- e-rara and e-manuscripta: Content Search 1.0 declared but returning HTTP 404.
+- e-newspaperarchives.ch: clearer reason for its demotion (Cloudflare challenge on all IIIF endpoints).
+- Platform names in their original language where no English name exists; operators in English.
+
 ## What's new in version 1.1
  
 - New platforms: Archives de la Ville de Genève, Bibliothèque de Genève (Iconography), e-periodica, the online portal of the Museum of Communication and the PTT Archives, and RISM Online.

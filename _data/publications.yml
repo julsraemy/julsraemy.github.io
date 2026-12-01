@@ -211,21 +211,11 @@
   year: 2026
   title: "IIIF in Switzerland: A Landscape of Compatible Platforms and Engaged Institutions"
   selected: true
-  version: "1.1"
+  version: "1.2"
   genre: Report
   place: Bern
   publisher: University of Bern
-  url: https://doi.org/10.5281/zenodo.23318838
-
-- type: report
-  authors: ["Raemy, Julien Antoine"]
-  year: 2026
-  title: "IIIF in Switzerland: A Landscape of Compatible Platforms and Engaged Institutions"
-  version: "1.0"
-  genre: Report
-  place: Bern
-  publisher: University of Bern
-  url: https://doi.org/10.5281/zenodo.23242984
+  url: https://doi.org/10.5281/zenodo.24721205
 
 - type: report
   authors: ["Cevey, Matthieu", "Raemy, Julien Antoine"]
