@@ -15,6 +15,9 @@ source "https://rubygems.org"
 
 gem "jekyll"
 
+# No longer bundled by default since Ruby 3.5/4.0
+gem "ostruct"
+
 # If you have any plugins, put them here!
 group :jekyll_plugins do
   gem "jekyll-algolia", "~> 1.0"

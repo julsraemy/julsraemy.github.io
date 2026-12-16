@@ -3,7 +3,7 @@
   so visitors without JavaScript simply get the full list.
 {%- endcomment -%}
 {%- assign pubs = site.data.publications -%}
-{%- capture types -%}thesis:Theses,article:Journal articles,paper:Conference papers,report:Reports,chapter:Book chapters,poster:Posters,presentation:Presentations,blog:Blog posts,interview:Interviews{%- endcapture -%}
+{%- capture types -%}thesis:Theses,article:Journal articles,paper:Conference papers,preprint:Preprints,report:Reports,chapter:Book chapters,poster:Posters,presentation:Presentations,blog:Blog posts,interview:Interviews{%- endcapture -%}
 {%- assign years = pubs | map: "year" | uniq | sort | reverse -%}
 <div class="pub-filter" hidden>
   <input class="pub-filter__search" type="search" placeholder="Search by title, author, venue…" aria-label="Search publications">

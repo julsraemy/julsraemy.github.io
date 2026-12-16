@@ -14,6 +14,7 @@
         {%- when "thesis" -%}{%- assign st = "Thesis" -%}
         {%- when "article" -%}{%- assign st = "ScholarlyArticle" -%}
         {%- when "paper" -%}{%- assign st = "ScholarlyArticle" -%}
+        {%- when "preprint" -%}{%- assign st = "ScholarlyArticle" -%}
         {%- when "chapter" -%}{%- assign st = "Chapter" -%}
         {%- when "report" -%}{%- assign st = "Report" -%}
         {%- when "presentation" -%}{%- assign st = "PresentationDigitalDocument" -%}
@@ -39,6 +40,9 @@
       "genre": {{ p.genre | jsonify }}
       {%- elsif p.type == "poster" %},
       "genre": "Poster"
+      {%- endif -%}
+      {%- if p.type == "preprint" %},
+      "creativeWorkStatus": "Preprint"
       {%- endif -%}
       {%- if p.institution %},
       "sourceOrganization": { "@type": "CollegeOrUniversity", "name": {{ p.institution | jsonify }} }
@@ -117,6 +121,15 @@
       {%- endif -%}
       {%- if p.lang %},
       "inLanguage": "{{ p.lang }}"
+      {%- endif -%}
+      {%- assign oa = p.links | where: "icon", ":unlock:" | first -%}
+      {%- if oa %},
+      "workExample": {
+        "@type": "CreativeWork",
+        "name": {{ oa.label | jsonify }},
+        "url": {{ oa.url | jsonify }},
+        "isAccessibleForFree": true
+      }
       {%- endif %}
     }{% unless forloop.last %},{% endunless %}
 {%- endfor %}

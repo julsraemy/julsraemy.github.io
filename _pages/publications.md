@@ -29,6 +29,10 @@ All references can be imported into Zotero with its browser connector, or downlo
 
 {% include publications/list.html type="paper" %}
 
+## Preprints :page_with_curl:
+
+{% include publications/list.html type="preprint" %}
+
 ## Reports and white papers :clipboard:
 
 {% include publications/list.html type="report" %}

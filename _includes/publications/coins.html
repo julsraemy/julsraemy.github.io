@@ -6,6 +6,8 @@ ctx_ver=Z39.88-2004
   &amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adissertation&amp;rft.title={{ p.title | url_encode }}&amp;rft.inst={{ p.institution | url_encode }}&amp;rft.degree={{ p.genre | url_encode }}
 {%- elsif p.type == "article" -%}
   &amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle={{ p.title | url_encode }}&amp;rft.jtitle={{ p.journal | url_encode }}
+{%- elsif p.type == "preprint" -%}
+  &amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=preprint&amp;rft.atitle={{ p.title | url_encode }}
 {%- elsif p.type == "chapter" -%}
   &amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle={{ p.title | url_encode }}&amp;rft.btitle={{ p.book | url_encode }}
 {%- elsif p.type == "report" -%}

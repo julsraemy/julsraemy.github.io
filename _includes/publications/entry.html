@@ -22,6 +22,7 @@
       {%- if p.pages %}, {{ p.pages }}{% endif %}.
       {%- if p.series %} {{ p.series }}.{% endif -%}
       {%- if p.place %} {{ p.place }}{% if p.publisher %}: {{ p.publisher }}{% endif %}.{% endif -%}
+    {%- elsif p.type == "preprint" %} Preprint.{% if p.note %} {{ p.note }}.{% endif %}
     {%- elsif p.blog %} <em>{{ p.blog }}</em>{{ p.blog_suffix }}{% if p.publisher %}, {{ p.publisher }}{% endif %}, {{ p.date }}.
     {%- else %} {% include publications/event.html pub=p %}.
     {%- endif -%}
@@ -33,7 +34,7 @@
   {%- if p.links -%}
   <span class="pub__links">
     {%- for link in p.links %}
-    <a class="pub__link" href="{{ link.url }}">:video_camera: {{ link.label }}</a>
+    <a class="pub__link" href="{{ link.url }}">{{ link.icon | default: ":video_camera:" }} {{ link.label }}</a>
     {%- endfor %}
   </span>
   {%- endif %}

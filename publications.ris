@@ -9,6 +9,7 @@ sitemap: false
   {%- when "article" -%}{%- assign ty = "JOUR" -%}
   {%- when "chapter" -%}{%- assign ty = "CHAP" -%}
   {%- when "report" -%}{%- assign ty = "RPRT" -%}
+  {%- when "preprint" -%}{%- assign ty = "UNPB" -%}
   {%- when "presentation" -%}{%- assign ty = "SLIDE" -%}
   {%- when "blog" -%}{%- assign ty = "BLOG" -%}
   {%- when "interview" -%}{%- assign ty = "BLOG" -%}

@@ -204,6 +204,15 @@
   pages: 68–73
   url: https://doi.org/10.2352/issn.2168-3204.2017.1.0.68
 
+# ---------- Preprints ----------
+
+- type: preprint
+  authors: ["Cornut, Murielle", "Raemy, Julien Antoine"]
+  year: 2026
+  title: "Rethinking Photo Album Representation Through IIIF"
+  note: "Submitted to the 11th International Conference on Digital Heritage (EuroMed 2026) proceedings (Springer Nature)"
+  url: https://doi.org/10.48620/103225
+
 # ---------- Reports and white papers ----------
 
 - type: report
@@ -248,6 +257,10 @@
   place: Cham
   publisher: Springer Nature Switzerland
   url: https://doi.org/10.1007/978-3-031-57675-1_4
+  links:
+    - label: "Open access (preprint, arXiv)"
+      url: https://doi.org/10.48550/arXiv.2309.16635
+      icon: ":unlock:"
 
 # ---------- Scientific posters ----------
 
