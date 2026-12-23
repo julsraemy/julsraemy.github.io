@@ -1,7 +1,7 @@
 ---
 date_published: 2013-05-24
 title: "About me"
-excerpt: "About Julien A. Raemy: from bookseller to PhD in Digital Humanities, working on the preservation and interoperability of cultural heritage data."
+excerpt: "About Julien A. Raemy: from bookseller to PhD in Digital Humanities, working on the preservation and semantic interoperability of cultural heritage data."
 toc: true
 toc_label: Table of Contents
 classes: about
@@ -12,7 +12,7 @@ permalink: /about/
 
 I'm [Julien Antoine Raemy][name] (he/him), originally from Fribourg, Switzerland. Trained as a bookseller, I went on to study Information Science at the [Haute école de gestion de Genève][heg] (HES-SO), then earned a PhD in Digital Humanities at the University of Basel.
 
-My work focuses on improving the digital preservation, dissemination and interoperability of cultural heritage and its metadata through open standards built on the [Linked Open Usable Data (LOUD)][phd] design principles. I'm an active member of the [International Image Interoperability Framework (IIIF)][iiif], [Linked Art][linkedart] and [ARK Alliance][ark] communities.
+My work focuses on improving the digital preservation, dissemination and semantic interoperability of cultural heritage and its metadata through open standards built on the [Linked Open Usable Data (LOUD)][phd] design principles. I'm an active member of the [International Image Interoperability Framework (IIIF)][iiif], [Linked Art][linkedart] and [ARK Alliance][ark] communities.
 
 Over more than ten years with memory institutions and research infrastructures, I have worked on managing, preserving and providing access to heritage holdings, from manuscripts and printed material to photographic and audiovisual collections. In practice, this means designing OAIS‑compliant processing workflows, helping to steer data governance, and implementing open interoperability standards (IIIF, Linked Art, CIDOC CRM, PREMIS, RiC) together with persistent identifiers (ARKs).
 

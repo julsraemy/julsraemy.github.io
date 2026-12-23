@@ -8,6 +8,7 @@
   --card-accent: #b9a77f;
   --badge-bg: #ece5d5;
   --muted: #6f6a5f;
+  --accent-text: #87713f;
   --tint: rgba(185, 167, 127, 0.07);
   --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
   --card-shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -22,6 +23,7 @@
     --card-accent: #b9a77f;
     --badge-bg: #4a4339;
     --muted: #a8a093;
+    --accent-text: #c9b78f;
     --tint: rgba(185, 167, 127, 0.08);
     --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
     --card-shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.45);
@@ -396,6 +398,15 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
+}
+
+/* Standards under "Semantic Interoperability", as on the social card */
+.home-hero__subkicker {
+  margin: 0.25em 0 0;
+  font-size: 0.75em;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  color: var(--accent-text);
 }
 
 .home-hero__title {

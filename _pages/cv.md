@@ -1,7 +1,7 @@
 ---
 date_published: 2022-07-11
 title: "CV"
-excerpt: "Curriculum vitae of Julien A. Raemy: experience in digital preservation, IIIF and linked data, teaching, community involvement, education and skills."
+excerpt: "Curriculum vitae of Julien A. Raemy: experience in digital preservation and semantic interoperability (IIIF, linked data), teaching, community involvement, education and skills."
 toc: true
 toc_label: Table of Contents
 toc_sticky: true
@@ -14,7 +14,7 @@ permalink: /cv/
 
 [Julien Antoine Raemy](https://name.pn/julien-antoine-raemy) (he/him) is a Semantic Architect and Project Manager at [docuteam](https://www.docuteam.ch/), where he designs digital preservation systems and drives IIIF strategy and linked data modelling for memory institutions, and an Associate Researcher at the University of Bern ([Walter Benjamin Kolleg / Digital Humanities Center](https://www.dh.unibe.ch/)). He holds a PhD in Digital Humanities from the University of Basel (2024) and a Bachelor's and a Master's degree in Information Science from the Haute école de gestion de Genève (HES‑SO).
 
-With more than ten years of experience with memory institutions and research infrastructures, he works on the preservation, dissemination and interoperability of cultural heritage through open standards built on the Linked Open Usable Data (LOUD) design principles. He has served on the IIIF Coordinating Committee since 2020 and is a member of the Linked Art Editorial Board and of the ARK Alliance Technical Working Group.
+With more than ten years of experience with memory institutions and research infrastructures, he works on the preservation, dissemination and semantic interoperability of cultural heritage through open standards built on the Linked Open Usable Data (LOUD) design principles. He has served on the IIIF Coordinating Committee since 2020 and is a member of the Linked Art Editorial Board and of the ARK Alliance Technical Working Group.
 
 More background is on the [About](/about/) page, and the projects he has contributed to are on the [Projects](/projects/) page.
 
