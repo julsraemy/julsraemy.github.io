@@ -28,6 +28,10 @@
   genre: PhD dissertation
   institution: University of Basel
   url: https://hdl.handle.net/20.500.14716/148352
+  links:
+    - label: "HTML version"
+      url: https://phd.julsraemy.ch/thesis.html
+      icon: ":globe_with_meridians:"
 
 - type: thesis
   authors: ["Raemy, Julien Antoine"]

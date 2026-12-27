@@ -22,7 +22,7 @@ title                    : "Julien A. Raemy"
 title_separator          : "-"
 subtitle                 : "Thoughts and discombobulations"
 name                     : "Julien Antoine Raemy"
-description              : "Thoughts and discombobulations of Julien A. Raemy, who works on cultural heritage, digital preservation and semantic interoperability. Trained as a bookseller, he went on to study Information Science and then earned a PhD in Digital Humanities. He focuses his work on improving the digital preservation, dissemination and semantic interoperability of cultural heritage and its metadata through open standards based on the design principles of Linked Open Usable Data (LOUD)."
+description              : "Julien A. Raemy works on digital heritage governance, bringing together digital preservation, open standards and semantic interoperability."
 url                      : https://julsraemy.ch
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : julsraemy/julsraemy.github.io
@@ -123,7 +123,7 @@ analytics:
 author:
   name             : "Julien A. Raemy"
   avatar           : "/assets/images/favicon.svg"
-  bio              : "Cultural Heritage · Digital Preservation · Semantic Interoperability. Active member of the International Image Interoperability Framework (IIIF), Linked Art, and the Archival Resource Key (ARK) Alliance."
+  bio              : "I work on digital heritage governance and help to develop open standards within the IIIF, Linked Art and ARK Alliance communities."
   location         : "Nyon, Switzerland"
   fediverse        : "@julsraemy@hcommons.social" # used for the fediverse:creator meta tag
   email            :
