@@ -21,7 +21,7 @@
 - name: Linked Art
   full: Linked Art
   url: https://linked.art/
-  since: 2023
+  since: 2020
   blurb: A shared Linked Open Usable Data model based on CIDOC CRM for describing cultural heritage, focused on artworks but also covering archival and bibliographic material, developed by a community that also specifies APIs giving access to data in that model.
   roles:
     - when: Since 2023

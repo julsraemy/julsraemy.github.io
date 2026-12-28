@@ -295,6 +295,13 @@ More background is on the [About](/about/) page, and the projects he has contrib
 
 <div class="cv-block" markdown="1">
 
+**Tonverein Bad Bonn** [:link:](https://www.badbonn.ch/)
+- Since 2025: Member
+
+</div>
+
+<div class="cv-block" markdown="1">
+
 **Association des amis de la Maison d'Ailleurs (AMDA)** [:link:](https://amda.ch/)
 - Since January 2008: Member
 

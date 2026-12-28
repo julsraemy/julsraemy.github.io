@@ -1,4 +1,37 @@
 # Skills shown on the CV (_includes/skills.html).
+- group: Project and team management
+  items:
+    - HERMES
+    - Public tenders
+    - Budgeting
+    - Contracts
+    - Stakeholder management
+    - Requirements analysis
+    - Team leadership
+
+- group: Teaching and mentoring
+  items:
+    - Teaching
+    - Training
+    - Workshops
+    - Mentoring
+    - Supervision
+
+- group: Communication
+  items:
+    - Talks
+    - Moderation
+    - Event organisation
+    - Technical writing
+    - Translation
+
+- group: Community and collaboration
+  items:
+    - Standards governance
+    - Editorial work
+    - Working groups
+    - Interdisciplinary research
+
 - group: Metadata and standards
   items:
     - ISAD(G)
@@ -14,16 +47,16 @@
     - CDWA
     - CCO
     - VRA Core
-    - Getty vocabularies (AAT, TGN, ULAN)
+    - Getty vocabularies
 
 - group: Digital preservation
   items:
-    - OAIS reference model
+    - OAIS
     - PREMIS
-    - Pre‑ingest and ingest workflows
-    - File format assessment and conversion
-    - Audiovisual preservation (IASA, FADGI, Memoriav)
-    - Fedora repository
+    - Ingest workflows
+    - File formats
+    - Audiovisual preservation
+    - Fedora
     - docuteam suite
 
 - group: APIs and models
@@ -33,14 +66,12 @@
     - OAI‑PMH
     - Linked Art
     - CIDOC CRM
-    - Records in Contexts (RiC‑CM, RiC‑O)
-    - Europeana Data Model (EDM)
+    - RiC‑CM
+    - RiC‑O
+    - EDM
 
 - group: Semantic Web
   items: [RDF, RDF/XML, JSON‑LD, Turtle, RDFS, OWL, SKOS, SPARQL, SHACL]
 
-- group: Programming and data
-  items: [Python, Bash, SQL, R, OpenRefine, pandas, Git, CI/CD]
-
-- group: Infrastructure
-  items: [Docker, Kubernetes, Triplestores, Neo4j]
+- group: Programming and infrastructure
+  items: [Python, Bash, SQL, R, OpenRefine, pandas, Git, CI/CD, Docker, Kubernetes, Triplestores, Neo4j]
