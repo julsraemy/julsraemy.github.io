@@ -1,53 +1,41 @@
-# Skills shown on the CV (_includes/skills.html).
+# Skills shown on the CV (_includes/skills.html). At most nine groups.
+- group: Governance and strategy
+  items:
+    - Data governance
+    - Standards governance
+    - Research data management
+    - Preservation strategy
+    - Open government data
+
 - group: Project and team management
   items:
     - HERMES
     - Public tenders
-    - Budgeting
+    - Resource planning
     - Contracts
     - Stakeholder management
     - Requirements analysis
-    - Team leadership
+    - Quality assurance
+    - Team coordination
+    - Working group leadership
 
-- group: Teaching and mentoring
+- group: Teaching and communication
   items:
     - Teaching
     - Training
-    - Workshops
     - Mentoring
-    - Supervision
-
-- group: Communication
-  items:
     - Talks
     - Moderation
-    - Event organisation
     - Technical writing
     - Translation
 
 - group: Community and collaboration
   items:
-    - Standards governance
     - Editorial work
-    - Working groups
+    - Community outreach
+    - Peer review
+    - Event organisation
     - Interdisciplinary research
-
-- group: Metadata and standards
-  items:
-    - ISAD(G)
-    - ISAAR(CPF)
-    - EAD
-    - MARC 21
-    - RDA
-    - METS/MODS
-    - BIBFRAME
-    - IFLA LRM
-    - Dublin Core
-    - LIDO
-    - CDWA
-    - CCO
-    - VRA Core
-    - Getty vocabularies
 
 - group: Digital preservation
   items:
@@ -59,19 +47,14 @@
     - Fedora
     - docuteam suite
 
-- group: APIs and models
-  items:
-    - IIIF APIs
-    - Activity Streams
-    - OAI‑PMH
-    - Linked Art
-    - CIDOC CRM
-    - RiC‑CM
-    - RiC‑O
-    - EDM
+- group: Archival and library standards
+  items: [ISAD(G), ISAAR(CPF), EAD, RiC, MARC 21, RDA, METS/MODS, BIBFRAME, Dublin Core]
 
-- group: Semantic Web
-  items: [RDF, RDF/XML, JSON‑LD, Turtle, RDFS, OWL, SKOS, SPARQL, SHACL]
+- group: Museum and heritage models
+  items: [CIDOC CRM, Linked Art, LIDO, CDWA, VRA Core, EDM, Getty vocabularies]
+
+- group: Interoperability and Linked Data
+  items: [IIIF APIs, OAI‑PMH, Activity Streams, RDF, JSON‑LD, SPARQL, SHACL, SKOS, OWL]
 
 - group: Programming and infrastructure
-  items: [Python, Bash, SQL, R, OpenRefine, pandas, Git, CI/CD, Docker, Kubernetes, Triplestores, Neo4j]
+  items: [Python, SQL, Bash, R, OpenRefine, Git, Docker, Kubernetes, Triplestores]
