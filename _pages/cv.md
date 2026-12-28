@@ -106,6 +106,9 @@ More background is on the [About](/about/) page, and the projects he has contrib
 - Authored a feasibility study for the IIIF Authorization Flow API on the Federal Archives' Online Access portal
 - Authored a blueprint for deploying persistent identifiers (ARKs) across the Federal Archives' IT ecosystem
 
+**Staff representation**
+- Member of the Personalkommission (PeKo), representing employees
+
 </div>
 
 </div>
